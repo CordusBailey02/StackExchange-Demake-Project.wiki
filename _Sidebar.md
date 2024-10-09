@@ -4,10 +4,10 @@
 - [Overview](Home)
 
 ## Libraries
-### Lib Terror Exchange
+### Terror Exchange
 
 ### Secure Connection Library
-- [Overview](SecureConnectionLibrary)
+- [Overview](SecureConnectionLibrary/Overview)
 - [Usage](Library1/Usage)
 
 
