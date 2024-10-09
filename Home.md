@@ -4,7 +4,7 @@ This wiki serves as the primary documentation hub for the StackExchange Demake P
 
 ## Project Overview
 
-Our StackExchange Demake Project focuses on developing a secure communication system inspired by StackExchange. We've implemented a client-server architecture with emphasis on cryptographic techniques such as Diffie-Hellman key exchange and XOR encryption.
+
 
 ## Key Features
 
