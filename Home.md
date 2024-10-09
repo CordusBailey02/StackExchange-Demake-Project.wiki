@@ -8,9 +8,6 @@ This wiki serves as the primary documentation hub for the StackExchange Demake P
 
 ## Key Features
 
-- Secure client-server communication using Diffie-Hellman key exchange
-- XOR encryption for message confidentiality
-- Modular design for easy integration and expansion
 - Cross-platform compatibility (Linux, macOS, Windows)
 
 ## Getting Started
