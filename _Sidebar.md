@@ -4,7 +4,6 @@
 - [Overview](Home)
 
 ## Libraries
-### Terror Exchange
 - [Terror Exchange](SecureConnectionLibrary)
 - [Secure Connection Library](SecureConnectionLibrary)
 
