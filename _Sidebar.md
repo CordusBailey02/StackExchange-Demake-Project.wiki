@@ -11,11 +11,8 @@
 
 
 
-
-
-
 ## General Documentation
-- [Getting Started](GettingStarted)
+- [Infrastructure](Infrastructure)
 - [Support](Support)
 
 ## About
