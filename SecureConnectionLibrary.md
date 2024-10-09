@@ -36,7 +36,7 @@ typedef struct {
 - 'g' is agreed upon prior, in this case '2' is used
 - Using these values, a private key is generated and a public key generated from the private key
 
-![Diagram](https://github.com/CordusBailey02/StackExchange-Demake-Project/blob/main/documentation/images/Connection%20Diagram.png)
+![DiffieDiagram](https://github.com/CordusBailey02/StackExchange-Demake-Project/blob/main/documentation/images/Diffie-Hellman%20Diagram.png)
 
 <br>
 <br>
@@ -68,6 +68,7 @@ typedef struct {
     6. Both client and server compute shared key
 
 #### The following diagram shows this process:
+![Diagram](https://github.com/CordusBailey02/StackExchange-Demake-Project/blob/main/documentation/images/Connection%20Diagram.png)
 
 <br>
 <br>
