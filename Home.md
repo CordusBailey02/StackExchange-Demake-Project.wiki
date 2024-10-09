@@ -18,4 +18,3 @@ This wiki serves as the primary documentation hub for the StackExchange Demake P
 ## User Guides
 
 
-We welcome contributions and feedback from the community. Thank you for your interest in the StackExchange Demake Project!
