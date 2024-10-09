@@ -21,12 +21,6 @@ This wiki serves as the primary documentation hub for the StackExchange Demake P
 - [API Reference](api-reference.md): Comprehensive list of functions and their usage.
 - [System Architecture](system-architecture.md): Overview of the project's design and components.
 
-## Developer Resources
-
-- [Contributing Guidelines](contributing-guidelines.md): How to contribute to the project.
-- [Development Roadmap](development-roadmap.md): Planned features and milestones.
-- [Troubleshooting](troubleshooting.md): Solutions to common issues.
-
 ## User Guides
 
 - [Client Usage Guide](client-usage-guide.md): Step-by-step instructions for using the client application.
