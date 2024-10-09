@@ -5,9 +5,8 @@
 
 ## Libraries
 ### Terror Exchange
-
-### Secure Connection Library
-- [Link](SecureConnectionLibrary)
+- [Terror Exchange](SecureConnectionLibrary)
+- [Secure Connection Library](SecureConnectionLibrary)
 
 
 
