@@ -20,4 +20,4 @@
 - [Support](Support)
 
 ## About
-For more information about the project, visit the [main repository](https://github.com/yourusername/yourrepository).
+For more information about the project, visit the [main repository](https://github.com/CordusBailey02/StackExchange-Demake-Project).
