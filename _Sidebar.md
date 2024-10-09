@@ -6,7 +6,7 @@
 ## Getting Started
 
 ## Technical Documentation
-## Networking
+### Networking
 - [Infrastructure](Infrastructure)
 
 ### Libraries
