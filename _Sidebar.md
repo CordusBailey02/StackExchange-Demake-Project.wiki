@@ -7,8 +7,7 @@
 ### Terror Exchange
 
 ### Secure Connection Library
-- [Overview](SecureConnectionLibrary/Overview)
-- [Usage](Library1/Usage)
+- [Link](SecureConnectionLibrary)
 
 
 
