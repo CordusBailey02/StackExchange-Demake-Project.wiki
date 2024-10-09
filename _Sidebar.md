@@ -13,6 +13,10 @@
 - [Terror Exchange](SecureConnectionLibrary)
 - [Secure Connection Library](SecureConnectionLibrary)
 
+### Client
+
+### Server
+
 ## User Guides/Documentation
 
 
