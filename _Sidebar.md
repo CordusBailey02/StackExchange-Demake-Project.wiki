@@ -16,7 +16,6 @@
 
 
 ## General Documentation
-- [FAQ](FAQ)
 - [Getting Started](GettingStarted)
 - [Support](Support)
 
