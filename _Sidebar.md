@@ -3,9 +3,16 @@
 ## Home
 - [Overview](Home)
 
-## Libraries
+## Getting Started
+
+## Technical Documentation
+### Libraries
 - [Terror Exchange](SecureConnectionLibrary)
 - [Secure Connection Library](SecureConnectionLibrary)
+
+## User Guides/Documentation
+
+
 
 
 
