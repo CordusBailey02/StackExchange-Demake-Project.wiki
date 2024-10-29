@@ -22,7 +22,7 @@ We decided to go with a cloud service provider to hosr our server side applicati
 For the development of the project, we decided to make it easier to access the databases. To help with this, we allowed the databases to be public facing to allow all outside connections. This lets us easily configure the databases and do all necessary setup easily without connecting to the server VM first.
 
 The following diagram show the cloud environment setup for the development:
-![Developement](DevelopmentCloudSetup.png)
+![Development](https://github.com/CordusBailey02/StackExchange-Demake-Project/blob/main/documentation/cloud-infrastructure/DevelopmentCloudSetup.png)
 
 <br>
 <br>
@@ -31,7 +31,8 @@ The following diagram show the cloud environment setup for the development:
 For the deployment of the project, we move the databases into a Virual Private Cloud(VPC) to segment them from internet. This allows only the server VM to connect to the databases and not outside connections. Doing this secures the connection between the server and databases since it is over an internal network.
 
 The following diagram show the cloud environment setup for the deployment:
-![Deployment](DeploymentCloudSetup.png)
+![Deployment](https://github.com/CordusBailey02/StackExchange-Demake-Project/blob/main/documentation/cloud-infrastructure/DeploymentCloudSetup.png)
+
 
 
 <br>
