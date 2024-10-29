@@ -5,7 +5,7 @@
 2. [Note about Sending Information (Message Parameters)](#note-about-sending-information-(message-parameters))
 3. [Calling Convention](#calling-convention)
 4. [Sending a Request to the Server](#sending-a-request-to-the-server)
-   - [Sending a Request Header (Client)](#sending-a-request-header-(client))
+   - [Sending a Request Header (Client)](#sending-a-request-header-client)
 
 
 ## Methods
