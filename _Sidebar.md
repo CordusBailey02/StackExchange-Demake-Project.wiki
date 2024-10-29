@@ -3,7 +3,6 @@
 ## Home
 - [Overview](Home)
 
-## Getting Started
 
 ## Technical Documentation
 ### Client-Server Communication
