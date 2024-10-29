@@ -2,10 +2,15 @@
 
 ## Table of Contents
 1. [Methods](#Methods)
+   - [Client and Server Send Methods](#client-and-server-send-methods)
+   - [Client and Server Receive Methods](#client-and-serber-receive-methods)
 2. [Note about Sending Information (Message Parameters)](#note-about-sending-information-message-parameters)
 3. [Calling Convention](#calling-convention)
 4. [Sending a Request to the Server](#sending-a-request-to-the-server)
    - [Sending a Request Header (Client)](#sending-a-request-header-client)
+   - [Sending a Response Header (Server)](#sending-a-response-header-server)
+   - [Sending a Request Parameters (Client)](#sending-a-request-parameters-client)
+   - [Sending a Response Parameters (Server)](#sending-a-response-parameters-server)
 
 
 ## Methods
