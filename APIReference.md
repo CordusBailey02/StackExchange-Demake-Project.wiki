@@ -9,8 +9,8 @@
 4. [Sending a Request to the Server](#sending-a-request-to-the-server)
    - [Sending a Request Header (Client)](#sending-a-request-header-client)
    - [Sending a Response Header (Server)](#sending-a-response-header-server)
-   - [Sending a Request Parameters (Client)](#sending-a-request-parameters-client)
-   - [Sending a Response Parameters (Server)](#sending-a-response-parameters-server)
+   - [Sending Request Parameters (Client)](#sending-request-parameters-client)
+   - [Sending Response Parameters (Server)](#sending-response-parameters-server)
 
 
 ## Methods
