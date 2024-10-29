@@ -17,6 +17,8 @@
 - [Terror Exchange](SecureConnectionLibrary)
 - [Secure Connection Library](SecureConnectionLibrary)
 
+## User Information/Guides
+
 ### Categories, Professions, and Verification Documentation
 - [Question Categories, Professions, and Verification Relation Table](Question-Categories,-Professions,-and-Verification-Relation-Table)
 
