@@ -114,7 +114,7 @@ This setup can also be deployed locally for testing or other purpose. To setup l
 Next you can recompile the server code and run it:
 ```
 ./comp.sh
-./server
+./server <Port>
 ```
 
 The connection string for the client needs to be changed from the server IP used to the local IP '127.0.0.1' for local usage. THen the client can be recompiled and ran:
