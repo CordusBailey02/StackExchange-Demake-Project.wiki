@@ -6,7 +6,7 @@ This project aims to recreate a simplified version of the StackExchange platform
 
 ## Team
 
-- [Run Time Terror]
+## Run Time Terror
 - [Cordus Bailey](https://github.com/CordusBailey02)
 - [Dave Jara](https://github.com/Djara2)
 - [Ben Meister](https://github.com/LaTechBen)
