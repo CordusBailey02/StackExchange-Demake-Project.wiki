@@ -6,6 +6,9 @@
 ## Getting Started
 
 ## Technical Documentation
+### Client-Server Communication
+- [Overview Diagram(with Protocol Overview)](OverviewDiagram(withProtocolOverview))
+
 ### Networking
 - [Infrastructure](Infrastructure)
 
