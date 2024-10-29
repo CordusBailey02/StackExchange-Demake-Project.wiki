@@ -8,6 +8,7 @@
 ## Technical Documentation
 ### Client-Server Communication
 - [Overview Diagram(with Protocol Overview)](OverviewDiagram(withProtocolOverview))
+- [API Reference](APIReference)
 
 ### Networking
 - [Infrastructure](Infrastructure)
