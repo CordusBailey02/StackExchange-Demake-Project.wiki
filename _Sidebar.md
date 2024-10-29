@@ -22,6 +22,8 @@
 ### Categories, Professions, and Verification Documentation
 - [Question Categories, Professions, and Verification Relation Table](Question-Categories,-Professions,-and-Verification-Relation-Table)
 
+### Email Verification
+- [Emails](Emails)
 
 ## About
 For more information about the project, visit the [main repository](https://github.com/CordusBailey02/StackExchange-Demake-Project).
