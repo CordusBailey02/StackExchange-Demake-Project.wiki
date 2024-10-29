@@ -4,6 +4,14 @@ Welcome to the StackExchange Demake Project Wiki!
 
 This project aims to recreate a simplified version of the StackExchange platform, focusing on core functionalities and learning key concepts in software development.
 
+## Team
+
+- [Run Time Terror]
+- [Cordus Bailey](https://github.com/CordusBailey02)
+- [Dave Jara](https://github.com/Djara2)
+- [Ben Meister](https://github.com/LaTechBen)
+- [Lucas Feazel](https://github.com/Lucas6658)
+
 ## Project Overview
 
 - **Purpose**: To demake StackExchange, implementing essential features while gaining hands-on experience with modern web technologies and software engineering practices.
@@ -38,13 +46,3 @@ This project aims to recreate a simplified version of the StackExchange platform
 1. Clone the repository
 2. Set up development environment
 3. Build and run the client and server applications
-
-
-## Team
-
-- [Run Time Terror]
-- [Cordus Bailey]
-- [Dave Jara]
-- [Ben Meister]
-- [Lucas Feazel]
-
