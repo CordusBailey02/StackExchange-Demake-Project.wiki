@@ -22,7 +22,7 @@ This project aims to recreate a simplified version of the StackExchange platform
 ## Key Components
 
 1. **Client Application**
-   - Built using PyQT for GUI interface
+   - Built using C++ QT for GUI interface
    - Uses a C client code to interact between the GUI and server application
 
 2. **Server Application**
