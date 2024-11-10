@@ -23,7 +23,7 @@
 
 * [2.9](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#29-profile) Profile
 
-* [2.10] Request Verification Window
+* [[2.10]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#210-request-verification-window) Request Verification Window
 
 * [2.11](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#211-question-page) Question Page
 
@@ -52,9 +52,9 @@
   * [2.14.17](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21417-full-url-is-not-needed) Full URL is Not Needed
   * [2.14.18](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21418-no-file-submitted) No File Submitted
   * [2.14.19](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21419-answer-option-is-not-available) Answer Option is Not Available
-  * [2.14.20] No Occupation Selected
-  * [2.14.21] No Files Selected
-  * [2.14.22] Verification Request Submitted
+  * [[2.14.20]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21420-no-occupation-selected) No Occupation Selected
+  * [[2.14.21]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21421-no-files-selected) No Files Selected
+  * [[2.14.22]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-verification-request-submitted) Verification Request Submitted
 ***
 
 ## 1. Introduction
@@ -154,7 +154,7 @@ This shows all the questions for a specific community. The user can follow and u
 
 This is the user's profile, it shows posted questions, answers, comments, and profile picture, which can be changed.
 
-In this window, the user can request for verification [2.10] and check whether they are verified or not.
+In this window, the user can request for verification [[2.10]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#210-request-verification-window) and check whether they are verified or not.
 
 ### 2.10 Request Verification Window
 
@@ -164,9 +164,11 @@ This is the verification request form a user must fill out to become verified in
 
 If the user clicks the button to add a file but does not choose any, a popup [[2.14.15]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21415-no-file-selected) will appear.
 
-If no occupation is selected, an error popup [2.14.20] will appear.
+If no occupation is selected, an error popup [[2.14.20]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21420-no-occupation-selected) will appear. And if the user tries to submit the request with no files selected, another error popup [[2.14.21]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21421-no-files-selected) will appear.
 
 An error popup will appear if the given LinkedIn: is too short [[2.14.16]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21416-linkedin-too-short), or includes the full URL [[2.14.17]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21417-full-url-is-not-needed).
+
+If the request is valid, a popup [[2.14.22]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-verification-request-submitted) informing the user the request has been submitted will appear.
 
 ### 2.11 Question Page
 
@@ -323,3 +325,5 @@ If the user is attempting to verify for an occupation, but has no files (proof),
 ![33_2 14 22_VerificationRequestSubmitted](https://github.com/user-attachments/assets/29eb8ce5-5e9e-45c3-b1b8-93b2d8e5fed9)
 
 A popup informing the user that the verification request has been submitted.
+
+[Back to Top](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#graphical-user-interface)
