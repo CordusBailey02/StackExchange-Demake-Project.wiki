@@ -76,11 +76,11 @@ URLs: www.qt.io, www.cplusplus.com, www.xml.com
 
 ![01_Login](https://github.com/user-attachments/assets/4cca8c96-3136-48f6-84f9-3a30686a272f)
 
-The first window shown to the user is this Login Window. The user has the options to login, create an account [2.2], use the forgot password feature [2.4], or close the window by clicking cancel.
+The first window shown to the user is this Login Window. The user has the options to login, create an account [[2.2]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#22-create-account), use the forgot password feature [[2.4]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#24-forgot-password), or close the window by clicking cancel.
 
-If the user enters wrong or non-existing credentials, a popup [2.13.1] will appear.
+If the user enters wrong or non-existing credentials, a popup [[2.13.1]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2131-login-failed) will appear.
 
-Another popup [2.13.2] will appear if the login attempt is successful.
+Another popup [[2.13.2]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2132-login-successful) will appear if the login attempt is successful.
 
 ### 2.2 Create Account
 
@@ -88,9 +88,9 @@ Another popup [2.13.2] will appear if the login attempt is successful.
 
 This is the create an account form users can fill out the above information to signup. Labels in the window specify specific parameters for some of the inputs. Length limits are set for each input, for example: the interface will not allow the password to be longer than 15 characters.
 
-Error popups will appear if: user's email is too short [2.13.3], user's email is not valid [2.13.4], given username is too short [2.13.5], given password is too short [2.13.6], and passwords do not match [2.13.7].
+Error popups will appear if: user's email is too short [[2.13.3]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2133-email-too-short), user's email is not valid [[2.13.4]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2134-email-not-valid), given username is too short [[2.13.5]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2135-username-too-short), given password is too short [[2.13.6]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2136-password-too-short), and passwords do not match [[2.13.7]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2137-passwords-do-not-match).
 
-Another popup [2.13.8] will appear if the create account attempt is successful.
+Another popup [[2.13.8]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2138-account-created-successfully) will appear if the create account attempt is successful.
 
 ![99_CreateAccountParameters](https://github.com/user-attachments/assets/86c86c4d-7214-4671-b453-f3c686c8c67e)
 
@@ -100,11 +100,11 @@ An example of valid inputs for creating an account. Note that the password field
 
 ![03_CodeWindow](https://github.com/user-attachments/assets/35c86474-c65f-4e87-aff4-ef11ab13390a)
 
-From the create account window [2.2], once users receive a code to their email account, they can click the "I have a code" button to submit the code as part of the verification process of an account.
+From the create account window [[2.2]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#22-create-account), once users receive a code to their email account, they can click the "I have a code" button to submit the code as part of the verification process of an account.
 
-Error popups will appear if the code is: not the correct length [2.13.9], not a number [2.13.10], negative [2.13.11].
+Error popups will appear if the code is: not the correct length [[2.13.9]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2139-code-length-is-incorrect), not a number [[2.13.10]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21310-code-is-not-a-number), negative [[2.13.11]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21311-code-is-negative).
 
-If successful, a popup [2.13.12] will appear.
+If successful, a popup [[2.13.12]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21312-code-accepted) will appear.
 
 ### 2.4 Forgot Password
 
@@ -112,17 +112,17 @@ If successful, a popup [2.13.12] will appear.
 
 Once an email address is given, users will receive an email to reset their password.
 
-Error popups will appear if the email is: too short [2.13.3], not valid [2.13.4].
+Error popups will appear if the email is: too short [[2.13.3]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2133-email-too-short), not valid [[2.13.4]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2134-email-not-valid).
 
-If the given email address is valid, a popup [2.13.13] will appear.
+If the given email address is valid, a popup [[2.13.13]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21313-email-accepted) will appear.
 
 ### 2.5 Main/Home Window
 
 ![05_MainWindow](https://github.com/user-attachments/assets/67dafd10-d1f5-49c1-b334-08879401c629)
 
-This is the main window of the Application, populated with arbitrary, placeholder filler data. From here, users can ask a question [2.6], search [2.7], see communities [2.8], access their profile [2.9], and access questions directly from the feed [2.10].
+This is the main window of the Application, populated with arbitrary, placeholder filler data. From here, users can ask a question [[2.6]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#26-ask-a-question), search [[2.7]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#27-search-results), see communities [[2.8]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#28-communities-tab), access their profile [[2.9]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#29-profile), and access questions directly from the feed [[2.10]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#210-question-page).
 
-If the user tries a search but the text box is empty, a popup [2.13.14] will appear.
+If the user tries a search but the text box is empty, a popup [[2.13.14]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21314-search-bar-is-empty) will appear.
 
 ### 2.6 Ask a Question
 
@@ -130,7 +130,7 @@ If the user tries a search but the text box is empty, a popup [2.13.14] will app
 
 Here the user can post a question and add an image to go with it.
 
-If the "Upload Image" button is pressed but no file is given, the informational popup [2.13.15] will appear.
+If the "Upload Image" button is pressed but no file is given, the informational popup [[2.13.15]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21315-no-file-selected) will appear.
 
 ### 2.7 Search Results
 
@@ -152,9 +152,9 @@ This is the user's profile, it shows posted questions, answers, comments, and pr
 
 In this window, a user can add: LinkedIn, resume, degree, certificates, and driver's license. And can view the submitted resume, degree, and certificates.
 
-If the user clicks the button to add a file but does not choose any, a popup [2.13.15] will appear.
+If the user clicks the button to add a file but does not choose any, a popup [[2.13.15]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21315-no-file-selected) will appear.
 
-An error popup will appear if the given LinkedIn: is too short [2.13.16], includes the full URL [2.13.17].
+An error popup will appear if the given LinkedIn: is too short [[2.13.16]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21316-linkedin-too-short), includes the full URL [[2.13.17]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21317-full-url-is-not-needed).
 
 ### 2.10 Question Page
 
@@ -162,9 +162,9 @@ An error popup will appear if the given LinkedIn: is too short [2.13.16], includ
 
 This is the page where the user can view a question, upvote or downvote, see the uploaded file, and see its answers. The upvote and downvote buttons disappear when the user votes or has already voted.
 
-If no file was submitted by the author, a popup [2.13.18] will appear when the "View File" button is clicked and the button will disappear.
+If no file was submitted by the author, a popup [[2.13.18]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21318-no-file-submitted) will appear when the "View File" button is clicked and the button will disappear.
 
-If a user who is not verified for the question's topic tries to answer the question by clicking the "Answer Question" button, an error popup [2.13.19] will appear.
+If a user who is not verified for the question's topic tries to answer the question by clicking the "Answer Question" button, an error popup [[2.13.19]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21319-answer-option-is-not-available) will appear.
 
 ### 2.11 Answer Page
 
