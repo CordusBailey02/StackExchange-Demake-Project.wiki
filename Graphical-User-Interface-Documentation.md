@@ -1,55 +1,55 @@
 # Graphical User Interface
 
 ## Table of Contents
-### 1. Introduction
-* 1.1 Reference
-### 2. UI Designs
+### 1. [Introduction](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#1-introduction-1)
+* 1.1 [Reference](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#11-reference)
+### 2. [UI Designs](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#2-ui-designs-1)
 
-* 2.1. Login
+* 2.1. [Login](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#21-login)
 
-* 2.2 Create Account
+* 2.2 [Create Account](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#22-create-account)
 
-* 2.3 Code Window
+* 2.3 [Code Window](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#23-code-window)
 
-* 2.4 Forgot Password
+* 2.4 [Forgot Password](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#24-forgot-password)
 
-* 2.5 Main/Home Window
+* 2.5 [Main/Home Window](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#25-mainhome-window)
 
-* 2.6 Ask a Question
+* 2.6 [Ask a Question](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#26-ask-a-question)
 
-* 2.7 Search Results
+* 2.7 [Search Results](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#27-search-results)
 
-* 2.8 Communities Tab
+* 2.8 [Communities Tab](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#28-communities-tab)
 
-* 2.9 Profile
+* 2.9 [Profile](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#29-profile)
 
-* 2.10 Question Page
+* 2.10 [Question Page](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#210-question-page)
 
-* 2.11 Answer Page
+* 2.11 [Answer Page](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#211-answer-page)
 
-* 2.12 Comment Page
+* 2.12 [Comment Page](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#212-comment-page)
 
-* 2.13 Popup Messages
+* 2.13 [Popup Messages](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#213-popup-messages)
 
-  * 2.13.1 Login Failed
-  * 2.13.2 Login Successful
-  * 2.13.3 Email Too Short
-  * 2.13.4 Email Not Valid
-  * 2.13.5 Username Too Short
-  * 2.13.6 Password Too Short
-  * 2.13.7 Passwords Do Not Match
-  * 2.13.8 Account Created Successfully
-  * 2.13.9 Code Length is Incorrect
-  * 2.13.10 Code is Not a Number
-  * 2.13.11 Code is Negative
-  * 2.13.12 Code Accepted
-  * 2.13.13 Email Accepted
-  * 2.13.14 Search Bar is Empty
-  * 2.13.15 No File Selected
-  * 2.13.16 LinkedIn Too Short
-  * 2.13.17 Full URL is Not Needed
-  * 2.13.18 No File Submitted
-  * 2.13.19 Answer Option is Not Available
+  * 2.13.1 [Login Failed](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2131-login-failed)
+  * 2.13.2 [Login Successful](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2132-login-successful)
+  * 2.13.3 [Email Too Short](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2133-email-too-short)
+  * 2.13.4 [Email Not Valid](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2134-email-not-valid)
+  * 2.13.5 [Username Too Short](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2135-username-too-short)
+  * 2.13.6 [Password Too Short](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2136-password-too-short)
+  * 2.13.7 [Passwords Do Not Match](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2137-passwords-do-not-match)
+  * 2.13.8 [Account Created Successfully](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2138-account-created-successfully)
+  * 2.13.9 [Code Length is Incorrect](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2139-code-length-is-incorrect)
+  * 2.13.10 [Code is Not a Number](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21310-code-is-not-a-number)
+  * 2.13.11 [Code is Negative](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21311-code-is-negative)
+  * 2.13.12 [Code Accepted](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21312-code-accepted)
+  * 2.13.13 [Email Accepted](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21313-email-accepted)
+  * 2.13.14 [Search Bar is Empty](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21314-search-bar-is-empty)
+  * 2.13.15 [No File Selected](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21315-no-file-selected)
+  * 2.13.16 [LinkedIn Too Short](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21316-linkedin-too-short)
+  * 2.13.17 [Full URL is Not Needed](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21317-full-url-is-not-needed)
+  * 2.13.18 [No File Submitted](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21318-no-file-submitted)
+  * 2.13.19 [Answer Option is Not Available](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21319-answer-option-is-not-available)
 
 ***
 
