@@ -178,7 +178,7 @@ If the request is valid, a popup [[2.14.22]](https://github.com/CordusBailey02/S
 
 ![10_QuestionPage](https://github.com/user-attachments/assets/3aae4798-550e-4184-a8c5-7ad676ce21e6)
 
-This is the page where the user can view a question, upvote or downvote, see the uploaded file, and see its answers. The upvote and downvote buttons disappear when the user votes or has already voted.
+This is the page where the user can view a question, upvote or downvote, see the uploaded file, and see its answers [[2.12]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#212-answer-page). The upvote and downvote buttons disappear when the user votes or has already voted.
 
 If no file was submitted by the author, a popup [[2.14.18]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21418-no-file-submitted) will appear when the "View File" button is clicked and the button will disappear.
 
@@ -188,7 +188,7 @@ If a user who is not verified for the question's topic tries to answer the quest
 
 ![11_AnswerPage](https://github.com/user-attachments/assets/de3adf6d-4061-4f12-8aa1-7fd7b78d5c78)
 
-Here in the answer window, users can upvote or downvote, and make a comment to the posted answer.
+Here in the answer window, users can upvote or downvote, and make a comment [[2.6]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#26-ask-a-question)[[2.13]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#213-comment-page) to the posted answer.
 
 ### 2.13 Comment Page
 
