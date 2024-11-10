@@ -98,6 +98,10 @@ If the given email address is valid, a popup [2.13.13] will appear.
 
 ### 2.5 Main/Home Window
 
+![05_MainWindow](https://github.com/user-attachments/assets/67dafd10-d1f5-49c1-b334-08879401c629)
+
+This is the main window of the Application, populated with arbitrary, placeholder filler data. From here, users can ask a question, search, access their profile, see 
+
 ### 2.6 Ask a Question
 
 ### 2.7 Search Results
