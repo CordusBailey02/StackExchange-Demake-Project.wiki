@@ -52,28 +52,58 @@ URLs: www.qt.io, www.cplusplus.com, www.xml.com
 
 ## 2. UI Designs
 
-### Login
+### 2.1 Login
 
-### Create Account
+### 2.2 Create Account
 
-### Code Window
+### 2.3 Code Window
 
-### Forgot Password
+### 2.4 Forgot Password
 
-### Main/Home Window
+### 2.5 Main/Home Window
 
-### Ask a Question
+### 2.6 Ask a Question
 
-### Search Results
+### 2.7 Search Results
 
-### Communities Tab
+### 2.8 Communities Tab
 
-### Profile
+### 2.9 Profile
 
-### Question Page
+### 2.10 Question Page
 
-### Answer Page
+### 2.11 Answer Page
 
-### Comment Page
+### 2.12 Comment Page
 
-### Popup Messages
+### 2.13 Popup Messages
+
+* 2.13.1
+
+* 2.13.2
+
+* 2.13.3
+
+* 2.13.4
+
+* 2.13.5
+
+* 2.13.6
+
+* 2.13.7
+
+* 2.13.8
+
+* 2.13.9
+
+* 2.13.10
+
+* 2.13.11
+
+* 2.13.12
+
+* 2.13.13
+
+* 2.13.14
+
+* 2.13.15
