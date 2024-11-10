@@ -162,38 +162,114 @@ In the comment window, users have the choice to upvote or downvote the comment.
 
 * 2.13.1 Login Failed
 
+![13_2 13 1_LoginFailed](https://github.com/user-attachments/assets/e02129e4-fbb4-4505-81c0-9e3912fcc80d)
+
+Incorrect credentials.
+
 * 2.13.2 Login Successful
+
+![25_2 13 2_LoginPass](https://github.com/user-attachments/assets/c726ea53-6dc4-4e72-862c-400ff6d29863)
+
+The credentials are valid and login happens.
 
 * 2.13.3 Email Too Short
 
+![14_2 13 3_EmailShort](https://github.com/user-attachments/assets/d0bcb65c-93c9-4539-bb03-07c02644901f)
+
+The email address length is too short.
+
 * 2.13.4 Email Not Valid
+
+![15_2 13 4_NotValidEmail](https://github.com/user-attachments/assets/22be0f5b-fa7c-4362-ba76-91c5765b26c1)
+
+The email address is not valid.
 
 * 2.13.5 Username Too Short
 
+![17_2 13 5_UsernameShort](https://github.com/user-attachments/assets/2da9ee0b-eade-4e8c-9d43-b65a2aab3401)
+
+The given username length is too short and must be at least 4 characters long.
+
 * 2.13.6 Password Too Short
+
+![18_2 13 6_PasswordShort](https://github.com/user-attachments/assets/70245949-4317-4e3e-8848-59fb11608133)
+
+The given password length is too short and must be at least 8 characters long.
 
 * 2.13.7 Passwords Do Not Match
 
+![19_2 13 7_PasswordsNotMatch](https://github.com/user-attachments/assets/308bbe69-dc84-48df-a329-21e013267a15)
+
+Password confirmation was not possible, passwords do not match.
+
 * 2.13.8 Account Created Successfully
+
+![20_2 13 8_CreateAccountPass](https://github.com/user-attachments/assets/e5d03f8a-3be1-4e77-bb6f-8db32e9bf9cd)
+
+All inputs are accepted and the account is created successfully. An email with a verification code is sent to the given email address.
 
 * 2.13.9 Code Length is Incorrect
 
+![21_2 13 9_CodeShort](https://github.com/user-attachments/assets/0c2d06d7-2f28-4397-a9e9-dfb246bfdf55)
+
+The given code's length is incorrect.
+
 * 2.13.10 Code Not a Number
+
+![22_2 13 10_CodeNotNumber](https://github.com/user-attachments/assets/28e57bf1-5cc0-44e3-b860-878c641a08f1)
+
+The given code is not a number.
 
 * 2.13.11 Code is Negative
 
+![23_2 13 11_CodeNegative](https://github.com/user-attachments/assets/b027b2fb-40d1-4836-a777-c85a3939b336)
+
+The given code is negative.
+
 * 2.13.12 Code Accepted
+
+![24_2 13 12_AccountCodePass](https://github.com/user-attachments/assets/c71765f2-c5c8-49f4-8d3e-cfa594ec7358)
+
+The given code is correct and is accepted, and the account is successfully verified.
 
 * 2.13.13 Email Accepted
 
+![16_2 13 13_EmailPass](https://github.com/user-attachments/assets/0df68b43-8e1a-41ae-98b8-eb7be43fcf7a)
+
+The email address for resetting the password is accepted and an email is sent to the given email address.
+
 * 2.13.14 Search Bar is Empty
+
+![25_2 13 14_SearchEmpty](https://github.com/user-attachments/assets/57cb222a-c1e6-4e64-a98e-77116e29c37d)
+
+The search bar is empty and there is nothing to search.
 
 * 2.13.15 No File Selected
 
+![26_2 13 15_NoFileSelected](https://github.com/user-attachments/assets/c40cc4dc-3e80-4c90-86ab-3f49ed467682)
+
+The user canceled uploading a file or image, so no file was selected.
+
 * 2.13.16 LinkedIn Too Short
+
+![29_2 13 16_LinkedInTooShort](https://github.com/user-attachments/assets/2a692045-6cec-4e18-bdca-301b32021fe3)
+
+The LinkedIn is too short.
 
 * 2.13.17 Full URL Not Needed
 
+![30_2 13 17_FullURLNotNeeded](https://github.com/user-attachments/assets/5df0b356-a88d-42cf-a131-79ec89e1366d)
+
+The expected input is not the full LinkedIn URL.
+
 * 2.13.18 No File Submitted
 
+![27_2 13 18_NoFileSubmitted](https://github.com/user-attachments/assets/8d8b8b02-427b-46af-a937-79a8f9919ec4)
+
+No file was submitted by the author of the question.
+
 * 2.13.19 Answer Option Not Available
+
+![28_2 13 19_AnswerOptionNotAvailable](https://github.com/user-attachments/assets/88920d84-ce4d-4ce2-8017-994043ebdf7d)
+
+The answer option is available only to users verified in the question's topic community.
