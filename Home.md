@@ -15,7 +15,7 @@ This project aims to recreate a simplified version of the StackExchange platform
 ## Project Overview
 
 - **Purpose**: To demake StackExchange, implementing essential features while gaining hands-on experience with modern web technologies and software engineering practices.
-- **Technologies**: C, PyQt for GUI, Cloud Infrastructure for backend/databases
+- **Technologies**: C, C++ Qt for GUI, Cloud Infrastructure for backend/databases
 - **Features**: Questions/Comments/Answers, Custom Communication Protocols, User Accounts, Communities
 - **Twist Feature**: Users must be verified for some topics to answer questions
 
