@@ -56,7 +56,7 @@ URLs: www.qt.io, www.cplusplus.com, www.xml.com
 
 ![01_Login](https://github.com/user-attachments/assets/4cca8c96-3136-48f6-84f9-3a30686a272f)
 
-The first window shown to the user is this Login Window. The user has the options to login, create an account, use the forgot password feature, or close the window by clicking cancel.
+The first window shown to the user is this Login Window. The user has the options to login, create an account [2.2], use the forgot password feature [2.4], or close the window by clicking cancel.
 
 If the user enters wrong or non-existing credentials, a popup [2.13.1] will appear.
 
@@ -80,7 +80,7 @@ An example of valid inputs for creating an account. Note that the password field
 
 ![03_CodeWindow](https://github.com/user-attachments/assets/35c86474-c65f-4e87-aff4-ef11ab13390a)
 
-From the create account window, once users receive a code to their email account, they can click the "I have a code" button to submit the code as part of the verification process of an account.
+From the create account window [2.2], once users receive a code to their email account, they can click the "I have a code" button to submit the code as part of the verification process of an account.
 
 Error popups will appear if the code is: not the correct length [2.13.9], not a number [2.13.10], negative [2.13.11].
 
@@ -100,21 +100,63 @@ If the given email address is valid, a popup [2.13.13] will appear.
 
 ![05_MainWindow](https://github.com/user-attachments/assets/67dafd10-d1f5-49c1-b334-08879401c629)
 
-This is the main window of the Application, populated with arbitrary, placeholder filler data. From here, users can ask a question, search, access their profile, see 
+This is the main window of the Application, populated with arbitrary, placeholder filler data. From here, users can ask a question [2.6], search [2.7], see communities [2.8], access their profile [2.9], and access questions directly from the feed [2.10].
+
+If the user tries a search but the text box is empty, a popup [2.13.14] will appear.
 
 ### 2.6 Ask a Question
 
+![06_AskQuestion](https://github.com/user-attachments/assets/502e14b9-4b15-4492-8341-9f4feb4f3b72)
+
+Here the user can post a question and add an image to go with it.
+
+If the "Upload Image" button is pressed but no file is given, the informational popup [2.13.15] will appear.
+
 ### 2.7 Search Results
+
+![07_SearchResults](https://github.com/user-attachments/assets/368f9375-48e5-4c50-8efd-194fc9da497e)
+
+The search results will appear for four categories: Communities, Questions, Answers, and Comments.
 
 ### 2.8 Communities Tab
 
+![08_CommunitiesTab](https://github.com/user-attachments/assets/be8a388a-ae4e-4e62-b53f-db5707de8a71)
+
+This shows all the questions for a specific community. The user can follow and unfollow it with the check box.
+
 ### 2.9 Profile
+
+![09_Profile](https://github.com/user-attachments/assets/b8df285c-bfcc-4033-b9da-7dc159017ac8)
+
+This is the user's profile, it shows posted questions, answers, comments, and profile picture, which can be changed.
+
+In this window, a user can add: LinkedIn, resume, degree, certificates, and driver's license. And can view the submitted resume, degree, and certificates.
+
+If the user clicks the button to add a file but does not choose any, a popup [2.13.15] will appear.
+
+An error popup will appear if the given LinkedIn: is too short [2.13.16], includes the full URL [2.13.17].
 
 ### 2.10 Question Page
 
+![10_QuestionPage](https://github.com/user-attachments/assets/3aae4798-550e-4184-a8c5-7ad676ce21e6)
+
+This is the page where the user can view a question, upvote or downvote, see the uploaded file, and see its answers. The upvote and downvote buttons disappear when the user votes or has already voted.
+
+If no file was submitted by the author, a popup [2.13.18] will appear when the "View File" button is clicked and the button will disappear.
+
+If a user who is not verified for the question's topic tries to answer the question by clicking the "Answer Question" button, an error popup [2.13.19] will appear.
+
 ### 2.11 Answer Page
 
+![11_AnswerPage](https://github.com/user-attachments/assets/de3adf6d-4061-4f12-8aa1-7fd7b78d5c78)
+
+Here in the answer window, users can upvote or downvote, and make a comment to the posted answer.
+
 ### 2.12 Comment Page
+
+![12_CommentPage](https://github.com/user-attachments/assets/f5ff5b8d-5779-48d2-a4b1-f605e246b173)
+
+In the comment window, users have the choice to upvote or downvote the comment.
 
 ### 2.13 Popup Messages
 
