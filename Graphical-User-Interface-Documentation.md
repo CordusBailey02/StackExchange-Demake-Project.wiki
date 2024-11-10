@@ -9,25 +9,27 @@
 
 * 2.2 Create Account
 
-* 2.3 Forgot Password
+* 2.3 Code Window
 
-* 2.4 Main/Home Window
+* 2.4 Forgot Password
 
-* 2.5 Ask a Question
+* 2.5 Main/Home Window
 
-* 2.6 Search Results
+* 2.6 Ask a Question
 
-* 2.7 Communities Tab
+* 2.7 Search Results
 
-* 2.8 Profile
+* 2.8 Communities Tab
 
-* 2.9 Question Page
+* 2.9 Profile
 
-* 2.10 Answer Page
+* 2.10 Question Page
 
-* 2.11 Comment Page
+* 2.11 Answer Page
 
-* 2.12 Popup Messages
+* 2.12 Comment Page
+
+* 2.13 Popup Messages
 
 ***
 
@@ -42,7 +44,7 @@ The main objective is to:
 ### 1.1 Reference
 The design contained in the document is created using Qt, a cross-platform application development framework for creating graphical user interfaces as well as cross-platform applications that run on various software and hardware platforms such as Windows, Linux, and MacOS.
 
-This specific project makes the use of C++ in Qt Creator and XML for the UI and formatting.
+This specific project makes use of C++ in Qt Creator and XML for the UI and formatting.
 
 URLs: www.qt.io, www.cplusplus.com, www.xml.com
 
@@ -53,6 +55,8 @@ URLs: www.qt.io, www.cplusplus.com, www.xml.com
 ### Login
 
 ### Create Account
+
+### Code Window
 
 ### Forgot Password
 
