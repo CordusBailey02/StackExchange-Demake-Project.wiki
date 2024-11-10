@@ -136,6 +136,10 @@ Here the user can post a question and add an image to go with it.
 
 If the "Upload Image" button is pressed but no file is given, the informational popup [[2.14.15]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21415-no-file-selected) will appear.
 
+![image](https://github.com/user-attachments/assets/5bf0745b-2dfa-4236-ad45-236ee1fbeb8b)
+
+When answering or making a comment, a similar window is used but without the option to add an image.
+
 ### 2.7 Search Results
 
 ![07_SearchResults](https://github.com/user-attachments/assets/368f9375-48e5-4c50-8efd-194fc9da497e)
