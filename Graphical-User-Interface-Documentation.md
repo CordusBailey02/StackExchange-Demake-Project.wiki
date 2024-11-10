@@ -31,6 +31,26 @@
 
 * 2.13 Popup Messages
 
+  * 2.13.1 Login Failed
+  * 2.13.2 Login Successful
+  * 2.13.3 Email Too Short
+  * 2.13.4 Email Not Valid
+  * 2.13.5 Username Too Short
+  * 2.13.6 Password Too Short
+  * 2.13.7 Passwords Do Not Match
+  * 2.13.8 Account Created Successfully
+  * 2.13.9 Code Length is Incorrect
+  * 2.13.10 Code is Not a Number
+  * 2.13.11 Code is Negative
+  * 2.13.12 Code Accepted
+  * 2.13.13 Email Accepted
+  * 2.13.14 Search Bar is Empty
+  * 2.13.15 No File Selected
+  * 2.13.16 LinkedIn Too Short
+  * 2.13.17 Full URL is Not Needed
+  * 2.13.18 No File Submitted
+  * 2.13.19 Answer Option is Not Available
+
 ***
 
 ## 1. Introduction
@@ -214,7 +234,7 @@ All inputs are accepted and the account is created successfully. An email with a
 
 The given code's length is incorrect.
 
-* 2.13.10 Code Not a Number
+* 2.13.10 Code is Not a Number
 
 ![22_2 13 10_CodeNotNumber](https://github.com/user-attachments/assets/28e57bf1-5cc0-44e3-b860-878c641a08f1)
 
@@ -256,7 +276,7 @@ The user canceled uploading a file or image, so no file was selected.
 
 The LinkedIn is too short.
 
-* 2.13.17 Full URL Not Needed
+* 2.13.17 Full URL is Not Needed
 
 ![30_2 13 17_FullURLNotNeeded](https://github.com/user-attachments/assets/5df0b356-a88d-42cf-a131-79ec89e1366d)
 
@@ -268,7 +288,7 @@ The expected input is not the full LinkedIn URL.
 
 No file was submitted by the author of the question.
 
-* 2.13.19 Answer Option Not Available
+* 2.13.19 Answer Option is Not Available
 
 ![28_2 13 19_AnswerOptionNotAvailable](https://github.com/user-attachments/assets/88920d84-ce4d-4ce2-8017-994043ebdf7d)
 
