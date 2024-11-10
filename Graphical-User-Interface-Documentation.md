@@ -156,7 +156,7 @@ This shows all the questions for a specific community. The user can follow and u
 
 ![09_Profile](https://github.com/user-attachments/assets/98bafeb4-b29b-4484-a6f6-78e8e5b58d50)
 
-This is the user's profile, it shows posted questions, answers, comments, and profile picture, which can be changed.
+This is the user's profile, it shows posted questions [[2.11]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#211-question-page), answers [[2.12]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#212-answer-page), comments [[2.13]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#213-comment-page), and profile picture, which can be changed.
 
 In this window, the user can request for verification [[2.10]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#210-request-verification-window) and check whether they are verified or not.
 
