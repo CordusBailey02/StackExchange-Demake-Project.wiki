@@ -19,6 +19,12 @@
 - [Terror Exchange](SecureConnectionLibrary)
 - [Secure Connection Library](SecureConnectionLibrary)
 
+## Frontend
+
+### Graphical User Interface
+
+- [Intro & Design](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation)
+
 ## User Information/Guides
 
 ### Categories, Professions, and Verification Documentation
