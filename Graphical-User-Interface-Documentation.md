@@ -160,32 +160,40 @@ In the comment window, users have the choice to upvote or downvote the comment.
 
 ### 2.13 Popup Messages
 
-* 2.13.1
+* 2.13.1 Login Failed
 
-* 2.13.2
+* 2.13.2 Login Successful
 
-* 2.13.3
+* 2.13.3 Email Too Short
 
-* 2.13.4
+* 2.13.4 Email Not Valid
 
-* 2.13.5
+* 2.13.5 Username Too Short
 
-* 2.13.6
+* 2.13.6 Password Too Short
 
-* 2.13.7
+* 2.13.7 Passwords Do Not Match
 
-* 2.13.8
+* 2.13.8 Account Created Successfully
 
-* 2.13.9
+* 2.13.9 Code Length is Incorrect
 
-* 2.13.10
+* 2.13.10 Code Not a Number
 
-* 2.13.11
+* 2.13.11 Code is Negative
 
-* 2.13.12
+* 2.13.12 Code Accepted
 
-* 2.13.13
+* 2.13.13 Email Accepted
 
-* 2.13.14
+* 2.13.14 Search Bar is Empty
 
-* 2.13.15
+* 2.13.15 No File Selected
+
+* 2.13.16 LinkedIn Too Short
+
+* 2.13.17 Full URL Not Needed
+
+* 2.13.18 No File Submitted
+
+* 2.13.19 Answer Option Not Available
