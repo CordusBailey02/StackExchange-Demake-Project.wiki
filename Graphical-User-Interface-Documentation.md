@@ -2,7 +2,7 @@
 
 ## Table of Contents
 ### 1. [Introduction](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#1-introduction-1)
-* 1.1 Reference
+* [1.1](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#11-reference) Reference
 ### 2. [UI Designs](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#2-ui-designs-1)
 
 * 2.1. [Login](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#21-login)
