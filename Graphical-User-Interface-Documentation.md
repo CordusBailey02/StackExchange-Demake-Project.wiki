@@ -72,9 +72,29 @@ Error popups will appear if: user's email is too short [2.13.3], user's email is
 
 Another popup [2.13.8] will appear if the create account attempt is successful.
 
+![99_CreateAccountParameters](https://github.com/user-attachments/assets/86c86c4d-7214-4671-b453-f3c686c8c67e)
+
+An example of valid inputs for creating an account. Note that the password field is protected.
+
 ### 2.3 Code Window
 
+![03_CodeWindow](https://github.com/user-attachments/assets/35c86474-c65f-4e87-aff4-ef11ab13390a)
+
+From the create account window, once users receive a code to their email account, they can click the "I have a code" button to submit the code as part of the verification process of an account.
+
+Error popups will appear if the code is: not the correct length [2.13.9], not a number [2.13.10], negative [2.13.11].
+
+If successful, a popup [2.13.12] will appear.
+
 ### 2.4 Forgot Password
+
+![04_ForgotPassword](https://github.com/user-attachments/assets/4fa6afe6-ecbb-4a3c-b52d-e3455fc3e98e)
+
+Once an email address is given, users will receive an email to reset their password.
+
+Error popups will appear if the email is: too short [2.13.3], not valid [2.13.4].
+
+If the given email address is valid, a popup [2.13.13] will appear.
 
 ### 2.5 Main/Home Window
 
