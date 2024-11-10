@@ -64,7 +64,7 @@ The main objective is to:
 ### 1.1 Reference
 The design contained in the document is created using Qt, a cross-platform application development framework for creating graphical user interfaces as well as cross-platform applications that run on various software and hardware platforms such as Windows, Linux, and MacOS.
 
-This specific project makes use of C++ in Qt Creator and XML for the UI and formatting.
+This specific project makes use of C++ in Qt Creator and XML for the UI formatting.
 
 URLs: www.qt.io, www.cplusplus.com, www.xml.com
 
