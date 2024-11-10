@@ -188,7 +188,7 @@ If a user who is not verified for the question's topic tries to answer the quest
 
 ![11_AnswerPage](https://github.com/user-attachments/assets/de3adf6d-4061-4f12-8aa1-7fd7b78d5c78)
 
-Here in the answer window, users can upvote or downvote, and make a comment [[2.6]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#26-ask-a-question)[[2.13]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#213-comment-page) to the posted answer.
+Here in the answer window, users can upvote or downvote, and make a comment [[2.6]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#26-ask-a-question) [[2.13]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#213-comment-page) to the posted answer.
 
 ### 2.13 Comment Page
 
