@@ -140,7 +140,7 @@ If the "Upload Image" button is pressed but no file is given, the informational 
 
 ![07_SearchResults](https://github.com/user-attachments/assets/368f9375-48e5-4c50-8efd-194fc9da497e)
 
-The search results will appear for four categories: Communities, Questions, Answers, and Comments.
+The search results will appear for four categories: Communities [[2.8]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#28-communities-tab), Questions [[2.11]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#211-question-page), Answers [[2.12]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#212-answer-page), and Comments [[2.13]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#213-comment-page).
 
 ### 2.8 Communities Tab
 
