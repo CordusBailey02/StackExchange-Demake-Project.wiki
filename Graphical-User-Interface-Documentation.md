@@ -90,7 +90,7 @@ Another popup [[2.14.2]](https://github.com/CordusBailey02/StackExchange-Demake-
 
 ![02_CreateAccount](https://github.com/user-attachments/assets/161ad0ba-d546-497b-b4ee-dd77ab8f8280)
 
-This is the create an account form users can fill out the above information to signup. Labels in the window specify specific parameters for some of the inputs. Length limits are set for each input, for example: the interface will not allow the password to be longer than 15 characters.
+This is the create an account form users can fill out the above information to signup. Labels in the window specify parameters for some of the inputs. Length limits are set for each input, for example: the interface will not allow the password to be longer than 15 characters.
 
 Error popups will appear if: user's email is too short [[2.14.3]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2143-email-too-short), user's email is not valid [[2.14.4]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2144-email-not-valid), given username is too short [[2.14.5]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2145-username-too-short), given password is too short [[2.14.6]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2146-password-too-short), and passwords do not match [[2.14.7]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-2147-passwords-do-not-match).
 
