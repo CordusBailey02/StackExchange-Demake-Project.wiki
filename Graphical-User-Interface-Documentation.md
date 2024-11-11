@@ -52,9 +52,9 @@
   * [2.14.17](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21417-full-url-is-not-needed) Full URL is Not Needed
   * [2.14.18](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21418-no-file-submitted) No File Submitted
   * [2.14.19](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21419-answer-option-is-not-available) Answer Option is Not Available
-  * [[2.14.20]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21420-no-occupation-selected) No Occupation Selected
-  * [[2.14.21]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21421-no-files-selected) No Files Selected
-  * [[2.14.22]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-verification-request-submitted) Verification Request Submitted
+  * [2.14.20](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21420-no-occupation-selected) No Occupation Selected
+  * [2.14.21](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-21421-no-files-selected) No Files Selected
+  * [2.14.22](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#-verification-request-submitted) Verification Request Submitted
 ***
 
 ## 1. Introduction
