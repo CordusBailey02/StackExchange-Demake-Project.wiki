@@ -23,7 +23,7 @@
 
 * [2.9](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#29-profile) Profile
 
-* [[2.10]](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#210-request-verification-window) Request Verification Window
+* [2.10](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#210-request-verification-window) Request Verification Window
 
 * [2.11](https://github.com/CordusBailey02/StackExchange-Demake-Project/wiki/Graphical-User-Interface-Documentation#211-question-page) Question Page
 
